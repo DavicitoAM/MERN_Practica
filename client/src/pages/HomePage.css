@@ -1,0 +1,107 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.quick-join-bar {
+  background: linear-gradient(120deg, var(--navy) 0%, #123D82 100%);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-shadow: 0 10px 25px rgba(10, 42, 94, 0.16);
+}
+
+.quick-join-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quick-join-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.quick-join-info h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.quick-join-info p {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.quick-join-form {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.quick-join-form input {
+  width: 170px;
+  padding: 0.72rem 0.9rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  text-align: center;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.quick-join-form input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 1.5px;
+}
+
+.quick-join-form input:focus {
+  outline: none;
+  border-color: var(--orange);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+@media (max-width: 840px) {
+  .quick-join-bar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.25rem;
+  }
+
+  .quick-join-form {
+    width: 100%;
+  }
+
+  .quick-join-form input {
+    flex: 1;
+  }
+
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,224 @@
+.round-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.round-top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--orange);
+  transform: translateX(-2px);
+}
+
+.refresh-btn {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.84rem;
+}
+
+.spin {
+  animation: spin-anim 0.8s linear infinite;
+}
+
+@keyframes spin-anim {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.round-hero-banner {
+  background: linear-gradient(120deg, var(--navy) 0%, #123D82 100%);
+  color: #fff;
+  border-radius: var(--radius-lg);
+  padding: 1.6rem 1.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-shadow: 0 10px 26px rgba(10, 42, 94, 0.16);
+}
+
+.round-hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.round-badges-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+}
+
+.status-pill.open {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6EE7B7;
+  border: 1px solid rgba(110, 231, 183, 0.35);
+}
+
+.status-pill.closed {
+  background: rgba(255, 255, 255, 0.15);
+  color: #E2E8F0;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #34D399;
+  animation: pulse-dot 2s infinite;
+}
+
+.code-copy-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.code-copy-pill:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.round-hero-place {
+  margin: 0.15rem 0 0;
+  font-size: 1.75rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.round-hero-place svg {
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+.round-hero-creator {
+  margin: 0;
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.82);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.close-round-btn {
+  padding: 0.8rem 1.35rem;
+  white-space: nowrap;
+}
+
+.round-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.round-closed-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 820px) {
+  .round-hero-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .close-round-btn {
+    width: 100%;
+  }
+
+  .round-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.error-card {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+  max-width: 480px;
+  margin: 2rem auto;
+}
+
+.error-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--danger-soft);
+  color: var(--danger);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.error-card h2 {
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+}
+
+.error-card p {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+}
+
+.round-skeleton-banner {
+  height: 130px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, #e5ebf5 25%, #f3f6fc 50%, #e5ebf5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+.round-skeleton-box {
+  height: 320px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, #e5ebf5 25%, #f3f6fc 50%, #e5ebf5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
